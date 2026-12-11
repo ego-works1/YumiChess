@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yumi Chess – Spiele gegen Yumi-Bots</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/fx.css">
+</head><body>
+<div class="nav"><div class="logo">♞ Yumi<b>Chess</b></div><small>Eine Katze. Acht Persönlichkeiten. Unendlich viel Aura.</small><button id="snd" class="nb" title="Sound">🔊</button><button id="rep" class="nb" title="Intro nochmal">🎬</button></div>
+<div class="app">
+<div class="col">
+ <div class="pbar"><img class="av" id="tAv"><div><div class="pn" id="tName"></div><div class="cap" id="tCap"></div></div><div class="bub" id="bub"></div></div>
+ <div class="bw"><div class="board" id="board"></div>
+  <div class="ov" id="promo"><div class="pr" id="prBox" style="display:flex"></div></div>
+  <div class="ov" id="over"><div class="card"><h2 id="oT"></h2><div class="bd"><p id="oP"></p><div class="elo" id="oE"></div><div class="btns" style="padding:0"><button class="big" id="again">Nochmal spielen</button></div></div></div></div>
+ </div>
+ <div class="pbar"><div class="av">🙂</div><div><div class="pn">Du <i id="myElo"></i></div><div class="cap" id="bCap"></div></div></div>
+</div>
+<div class="side">
+ <div class="sh">Gegner wählen <span id="sElo"></span></div>
+ <div class="bots" id="bots"></div>
+ <div class="info" id="info"></div>
+ <div class="mv-list" id="moves"></div>
+ <div class="st" id="status"></div>
+ <div class="aur"><div style="display:flex;justify-content:space-between"><span>🗿 Aura</span><span id="auT">0 / 1000</span></div><div class="bar"><i id="auF"></i></div></div>
+ <div class="btns"><button id="undo">↶ Zurück</button><button id="flip">⇅ Drehen</button><button id="resign">🏳 Aufgeben</button></div>
+ <div class="btns"><button class="big" id="restart">Neue Partie</button><button id="fen">FEN</button><button id="pgn">PGN</button></div>
+</div></div>
+
+<script src="js/chess.js"></script><script src="js/sf-data.js"></script><script src="js/engine.js"></script>
+<script src="js/bots.js"></script><script src="js/fx.js"></script><script src="js/game.js"></script>
+</body></html>
